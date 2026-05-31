@@ -1,0 +1,14 @@
+dependencies:
+  - id: esp-idf
+    version: ">=4.0.0"
+    id: driver
+    id: freertos
+    id: nvs_flash
+    id: esp_system
+    id: esp_event
+    id: esp_log
+    id: esp_timer
+    id: esp_wifi
+    id: esp_netif
+description: "ESP-IDF component setup that makes my life easier, some macros"
+url: "https://github.com/Sivves/QuickStart-MyLife"
