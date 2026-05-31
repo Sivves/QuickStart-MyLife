@@ -10,5 +10,5 @@ dependencies:
     id: esp_timer
     id: esp_wifi
     id: esp_netif
-description: "ESP-IDF component setup that makes my life easier, some macros"
+description: "ESP-IDF component setup that makes my life easier"
 url: "https://github.com/Sivves/QuickStart-MyLife"
